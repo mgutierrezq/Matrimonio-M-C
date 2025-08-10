@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimonio - Matías & [Nombre]</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #d4a373;
+            padding: 10px 0;
+            text-align: center;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 80px 20px;
+            min-height: 100vh;
+        }
+        #inicio { background-color: #fefae0; }
+        #confirmacion { background-color: #faedcd; }
+        #ubicacion { background-color: #fefae0; }
+        #cronograma { background-color: #faedcd; }
+        #lista-deseos { background-color: #fefae0; }
+        h1, h2 { text-align: center; }
+        form {
+            max-width: 400px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+        input, textarea, button, select {
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background: #d4a373;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #b07d53;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#confirmacion">Confirmación</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#cronograma">Cronograma</a>
+        <a href="#lista-deseos">Lista de deseos</a>
+    </nav>
+
+    <section id="inicio">
+        <h1>¡Bienvenidos a nuestro Matrimonio!</h1>
+        <p style="max-width: 600px; margin: auto; text-align: center;">
+            Queridos amigos y familiares, estamos muy felices de compartir este día tan especial con ustedes.
+            Gracias por ser parte de nuestra historia y acompañarnos en este momento tan importante de nuestras vidas.
+        </p>
+    </section>
+
+    <section id="confirmacion">
+        <h2>Confirmación de Asistencia</h2>
+        <form>
+            <input type="text" placeholder="Nombre completo" required>
+            <select required>
+                <option value="">¿Asistirás?</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select>
+            <input type="number" placeholder="Número de acompañantes" min="0">
+            <textarea placeholder="Comentarios o necesidades especiales"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <section id="ubicacion">
+        <h2>Ubicación</h2>
+        <p style="text-align: center;">La ceremonia y recepción se realizarán en: <br><strong>[Nombre del lugar]</strong><br>[Dirección]</p>
+        <div style="text-align: center;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..." width="80%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section id="cronograma">
+        <h2>Cronograma del Día</h2>
+        <ul style="max-width: 600px; margin: auto;">
+            <li>15:00 - Ceremonia</li>
+            <li>16:00 - Fotos y recepción</li>
+            <li>18:00 - Cena</li>
+            <li>20:00 - Baile</li>
+            <li>00:00 - Despedida</li>
+        </ul>
+    </section>
+
+    <section id="lista-deseos">
+        <h2>Lista de Deseos</h2>
+        <p style="text-align: center;">Si desean hacernos un regalo, aquí algunas ideas que nos encantarían:</p>
+        <ul style="max-width: 600px; margin: auto;">
+            <li>Aporte para nuestro viaje de luna de miel</li>
+            <li>Electrodomésticos</li>
+            <li>Decoración para el hogar</li>
+        </ul>
+    </section>
+</body>
+</html>
